@@ -1,0 +1,4 @@
+/lab2/primary-data/*
+/lab2/standby-data/*
+*.log
+*.pid
